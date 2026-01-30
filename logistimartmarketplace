@@ -1,0 +1,8 @@
+Logistimart/
+│ package.json
+│ server.js
+│ README.md
+│ .gitignore
+│
+├── public/
+└── src/
